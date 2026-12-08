@@ -28,11 +28,11 @@ Aplicación de escritorio desarrollada en C# con Windows Forms para registrar lo
 
 ## Proceso
 
-1. La aplicación verifica que el nombre, el teléfono, el plan y la forma de pago estén seleccionados.
-2. Suma el precio del plan y los servicios elegidos para obtener el subtotal.
-3. Si el pago es en efectivo, calcula un descuento del 5 % del subtotal. Si es con tarjeta, calcula un recargo del 3 %. Con transferencia no aplica ninguno.
-4. Calcula el total con la fórmula: **total = subtotal - descuento + recargo**.
-5. Muestra los importes con dos decimales.
+ La aplicación verifica que el nombre, el teléfono, el plan y la forma de pago estén seleccionados.
+ Suma el precio del plan y los servicios elegidos para obtener el subtotal.
+ Si el pago es en efectivo, calcula un descuento del 5 % del subtotal. Si es con tarjeta, calcula un recargo del 3 %. Con transferencia no aplica ninguno.
+ Calcula el total con la fórmula: total = subtotal - descuento + recargo.
+ Muestra los importes con dos decimales.
 
 ## Datos de salida
 
