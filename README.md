@@ -1,8 +1,4 @@
-
-
 ## Sustentante: EDWARD ALBERTO MOREL RAMIREZ
-
-
 
 ## Descripción
 
@@ -14,7 +10,7 @@ Aplicación de escritorio desarrollada en C# con Windows Forms para registrar lo
 - **Teléfono:** texto obligatorio.
 - **Edad:** número entre 14 y 80.
 - **Plan:** se debe elegir una opción.
-  - Básico: RD$ 1,200.00
+- Básico: RD$ 1,200.00
   - Estándar: RD$ 1,800.00
   - Premium: RD$ 2,500.00
 - **Servicios adicionales:** selección opcional; se pueden combinar.
