@@ -10,17 +10,17 @@ Aplicación de escritorio desarrollada en C# con Windows Forms para registrar lo
 - **Teléfono:** texto obligatorio.
 - **Edad:** número entre 14 y 80.
 - **Plan:** se debe elegir una opción.
-- Básico: RD$ 1,200.00
-  - Estándar: RD$ 1,800.00
-  - Premium: RD$ 2,500.00
+ Básico: RD$ 1,200.00
+ Estándar: RD$ 1,800.00
+  Premium: RD$ 2,500.00
 - **Servicios adicionales:** selección opcional; se pueden combinar.
-  - Entrenador personal: RD$ 1,000.00
-  - Casillero: RD$ 300.00
-  - Clases de spinning: RD$ 500.00
+  Entrenador personal: RD$ 1,000.00
+  Casillero: RD$ 300.00
+  Clases de spinning: RD$ 500.00
 - **Forma de pago:** se debe elegir una opción.
-  - Efectivo: 5 % de descuento.
-  - Tarjeta: 3 % de recargo.
-  - Transferencia: sin cambio.
+  Efectivo: 5 % de descuento.
+  Tarjeta: 3 % de recargo.
+  Transferencia: sin cambio.
 
 ## Proceso
 
@@ -32,9 +32,9 @@ Aplicación de escritorio desarrollada en C# con Windows Forms para registrar lo
 
 ## Datos de salida
 
-- Subtotal mensual.
-- Descuento, si se paga en efectivo.
-- Recargo, si se paga con tarjeta.
-- Total a pagar.
-- Mensajes de validación cuando falten datos requeridos.
+Subtotal mensual.
+Descuento, si se paga en efectivo.
+Recargo, si se paga con tarjeta.
+Total a pagar.
+Mensajes de validación cuando falten datos requeridos.
 
